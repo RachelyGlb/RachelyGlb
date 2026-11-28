@@ -1,4 +1,4 @@
-# Rachely Gotlib — Coding Portfolio 👩‍💻
+# Rachely Gotlib 👩‍💻
 
 **Computer Science Student | Strong in C & Java, and eager to learn additional languages ​​and technologies**
 
