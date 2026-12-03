@@ -1,19 +1,24 @@
 # Rachely Gotlib 👩‍💻
 
-Computer Science student at **The Open University**, working mainly in **C** and **Java**.
-I enjoy algorithms, systems programming and code that is built to be read.
+Computer Science student at **The Open University**, working in **C**, **Java** and **Python**.
+I am strongest close to the machine, in operating systems and computer organization, and I build full products with AI tools such as Claude Code.
 
-## 🚀 Featured project
+## 🚀 Projects
 
-**[assembler-project](https://github.com/RachelyGlb/assembler-project)** is a two-pass assembler for an imaginary 10-bit machine, written in strict C90.
-It expands macros, encodes the program in base 4 and writes the object, entries and externals files.
-It was rebuilt from scratch against a written specification, with a test suite that runs the real binary.
+**[assembler-project](https://github.com/RachelyGlb/assembler-project)** · C90  
+A two-pass assembler for an imaginary 10-bit machine: macro expansion, base 4 encoding and object, entries and externals files. It was rebuilt against a written specification, with a test suite that runs the real binary. ▶️ **[Live demo](https://rachelyglb.github.io/assembler-project/)**
 
-▶️ **[Live demo](https://rachelyglb.github.io/assembler-project/)**
+**[HesedRide](https://github.com/RachelyGlb/HesedRide)** · Python (FastAPI), React Native, PostgreSQL · in development  
+A matching and real-time routing system that connects volunteer drivers with patients who need medical transportation.
 
-## 🛠️ Tools
+**Signoff** · TypeScript (Next.js), PostgreSQL (Supabase) · private, in development  
+A multi-tenant invoice approval system that replaces spreadsheets with a clear audit trail, with AI extraction of invoice data and security testing at every stage.
 
-**Languages:** C, Java  
+## 🛠️ Skills
+
+**Languages:** C, Java, Python  
+**Strong areas:** operating systems, computer organization, systems programming  
+**AI-assisted development:** Claude Code, with written specifications, tests and reviews  
 **Tools:** Git, GitHub, Make, VS Code, CLion
 
 ## 📫 Contact
