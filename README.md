@@ -16,10 +16,12 @@ A multi-tenant invoice approval system that replaces spreadsheets with a clear a
 
 ## Skills
 
-**Languages:** C, Java, Python  
+![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+
 **Strong areas:** operating systems, computer organization, systems programming  
 **AI engineering:** agentic development with Claude Code (specification first, multi-agent workflows, automated tests, independent review) and LLM features built on the Claude API (vision extraction, structured output, evals)  
-**Tools:** Git, GitHub, Make, VS Code, CLion
+
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) ![Make](https://img.shields.io/badge/Make-6D00CC?logo=gnu&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=vscodium&logoColor=white) ![CLion](https://img.shields.io/badge/CLion-000000?logo=clion&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)
 
 ## Contact
 
