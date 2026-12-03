@@ -21,7 +21,7 @@ A multi-tenant invoice approval system that replaces spreadsheets with a clear a
 **AI engineering:** agentic development with Claude Code (specification first, multi-agent workflows, automated tests, independent review) and LLM features built on the Claude API (vision extraction, structured output, evals)  
 **Tools:** Git, GitHub, Make, VS Code, CLion
 
-## Contact
+## ⋙ Contact
 
 Rachely.dev@gmail.com
 
