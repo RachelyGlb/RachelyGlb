@@ -25,4 +25,4 @@ A multi-tenant invoice approval system that replaces spreadsheets with a clear a
 
 Rachely.dev@gmail.com
 
-> "Every expert was once a beginner" ✨
+> "Every expert was once a beginner" 
